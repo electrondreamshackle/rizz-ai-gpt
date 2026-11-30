@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/kqNucp2IFgubCumXo">
+  <a href="https://share.google/IkbiASt3juTEgwntv">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-AD1457?style=for-the-badge&logo=google&labelColor=212121&color=F06292" alt="Open the Guide" />
   </a>
 </div>
@@ -88,7 +88,7 @@ Most rizz guides give you generic pickup lines. **This guide teaches you the psy
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/kqNucp2IFgubCumXo">
+  <a href="https://share.google/IkbiASt3juTEgwntv">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-AD1457?style=for-the-badge&logo=google&labelColor=212121&color=F06292" alt="Start the Guide" />
   </a>
 </div>
@@ -239,7 +239,7 @@ Yes — starts from openers.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/kqNucp2IFgubCumXo">
+  <a href="https://share.google/IkbiASt3juTEgwntv">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-AD1457?style=for-the-badge&logo=google&labelColor=212121&color=F06292" alt="Open the Guide" />
   </a>
 </div>
